@@ -45,11 +45,11 @@ The system is designed to be **transparent, explainable, and trustworthy** — u
 ![Anomaly Summary](./screenshots/Anomaly_Summary.png)
 
 ### 🔁 Scenario Comparison
-![Scenario 1](./screenshots/Comparision_1.png)
-![Scenario 2](./screenshots/Comparision_2.png)
+![Scenario 1](./screenshots/Comparison_1.png)
+![Scenario 2](./screenshots/Comparison_2.png)
 
 ### 🤖 Scenario AI Summary
-![Scenario Summary](./screenshots/Comparision_Summary.png)
+![Scenario Summary](./screenshots/Comparison_Summary.png)
 
 ---
 
