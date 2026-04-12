@@ -21,6 +21,36 @@ VaultCast enables users to:
 
 The system is designed to be **transparent, explainable, and trustworthy** — uncertainty is treated as useful planning information, not a warning.
 
+## 🖼️ Screenshots
+
+### 🏠 Home Screen
+![Home Screen](./screenshots/HomeScreen.png)
+
+### 📁 Upload CSV
+![Upload CSV](./screenshots/Landing_UploadCSV.png)
+
+### 📈 Forecast Dashboard
+![Forecast 1](./screenshots/Forecast_1.png)
+![Forecast 2](./screenshots/Forecast_2.png)
+![Forecast 3](./screenshots/Forecast_3.png)
+
+### 🤖 Forecast AI Summary
+![Forecast Summary](./screenshots/Forecast_Summary.png)
+
+### 🚨 Anomaly Detection
+![Anomaly 1](./screenshots/Anomaly_1.png)
+![Anomaly 2](./screenshots/Anomaly_2.png)
+
+### 🤖 Anomaly AI Summary
+![Anomaly Summary](./screenshots/Anomaly_Summary.png)
+
+### 🔁 Scenario Comparison
+![Scenario 1](./screenshots/Comparison_1.png)
+![Scenario 2](./screenshots/Comparison_2.png)
+
+### 🤖 Scenario AI Summary
+![Scenario Summary](./screenshots/Comparison_Summary.png)
+
 ---
 
 ## 🧠 Key Features
