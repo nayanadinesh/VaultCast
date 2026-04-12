@@ -3,6 +3,9 @@
 
 VaultCast is an AI-powered forecasting dashboard that transforms raw time-series data into actionable business insights through forecasting, anomaly detection, scenario analysis, and structured AI-generated explanations — built for non-technical users who need honest, transparent predictions.
 
+🔗 **Live Demo:** [VaultCast]((https://vault-cast-gz9v.vercel.app/)) 
+
+
 ---
 
 ## 🌟 Overview
