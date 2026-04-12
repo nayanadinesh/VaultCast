@@ -170,6 +170,4 @@ VaultCast is built around:
 
 This project is for educational and hackathon purposes.
 
----
 
-> ❤️ Built with a focus on clarity, usability, and intelligent decision-making.
